@@ -1,5 +1,5 @@
 # StageFlow Radar — Vagas Encontradas
 
-Ultima execucao: `2026-12-13 02:34` | Novas vagas filtradas: **0**
+Ultima execucao: `2026-12-14 02:21` | Novas vagas filtradas: **0**
 
 Nenhuma vaga nova encontrada nesta execucao.
